@@ -1,0 +1,423 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Admin",
+      "email": "admin@lms.mn",
+      "password": "123456",
+      "role": "ADMIN",
+      "status": "active",
+      "bio": "System administrator"
+    },
+    {
+      "id": "u2",
+      "name": "Bat",
+      "email": "teacher@lms.mn",
+      "password": "123456",
+      "role": "TEACHER",
+      "status": "active",
+      "bio": "Mathematik"
+    },
+    {
+      "id": "3bf6525b-df10-4c6e-8eca-8d0bebce0ddd",
+      "name": "Bazraa",
+      "email": "bazraa10@gmail.com",
+      "password": "11223344",
+      "role": "TEACHER",
+      "status": "active",
+      "bio": "Helnii hicheel"
+    },
+    {
+      "id": "t3",
+      "name": "Saraa",
+      "email": "saraa@lms.mn",
+      "password": "123456",
+      "role": "TEACHER",
+      "status": "active",
+      "bio": "Baigaliin uhaan"
+    },
+    {
+      "id": "t4",
+      "name": "Munkh",
+      "email": "munkh@lms.mn",
+      "password": "123456",
+      "role": "TEACHER",
+      "status": "active",
+      "bio": "Sport"
+    },
+    {
+      "id": "u3",
+      "name": "Ochir",
+      "email": "student@lms.mn",
+      "password": "123456",
+      "role": "STUDENT",
+      "status": "active",
+      "bio": "10A"
+    },
+    {
+      "id": "63b185be-88d3-406d-b1af-0262a4d1bd92",
+      "name": "Bayr",
+      "email": "bayr10@gmail.com",
+      "password": "11223344",
+      "role": "STUDENT",
+      "status": "active",
+      "bio": "10A"
+    },
+    {
+      "id": "6d9d52a7-e515-467e-8191-6c0cce0934ef",
+      "name": "Baldan",
+      "email": "baldan10@gmail.com",
+      "password": "11223344",
+      "role": "STUDENT",
+      "status": "active",
+      "bio": "10A"
+    },
+    {
+      "id": "s04",
+      "name": "Anu",
+      "email": "anu10@lms.mn",
+      "password": "123456",
+      "role": "STUDENT",
+      "status": "active",
+      "bio": "10A"
+    },
+    {
+      "id": "s05",
+      "name": "Temuulen",
+      "email": "temuulen10@lms.mn",
+      "password": "123456",
+      "role": "STUDENT",
+      "status": "active",
+      "bio": "10A"
+    },
+    {
+      "id": "s06",
+      "name": "Nomin",
+      "email": "nomin10@lms.mn",
+      "password": "123456",
+      "role": "STUDENT",
+      "status": "active",
+      "bio": "10A"
+    },
+    {
+      "id": "s07",
+      "name": "Bilguun",
+      "email": "bilguun10@lms.mn",
+      "password": "123456",
+      "role": "STUDENT",
+      "status": "active",
+      "bio": "10A"
+    },
+    {
+      "id": "s08",
+      "name": "Maral",
+      "email": "maral10@lms.mn",
+      "password": "123456",
+      "role": "STUDENT",
+      "status": "active",
+      "bio": "10A"
+    },
+    {
+      "id": "s09",
+      "name": "Tugs",
+      "email": "tugs10@lms.mn",
+      "password": "123456",
+      "role": "STUDENT",
+      "status": "active",
+      "bio": "10A"
+    },
+    {
+      "id": "s10",
+      "name": "Erkhem",
+      "email": "erkhem10@lms.mn",
+      "password": "123456",
+      "role": "STUDENT",
+      "status": "active",
+      "bio": "10A"
+    },
+    {
+      "id": "s11",
+      "name": "Khulan",
+      "email": "khulan10@lms.mn",
+      "password": "123456",
+      "role": "STUDENT",
+      "status": "active",
+      "bio": "10B"
+    },
+    {
+      "id": "s12",
+      "name": "Anand",
+      "email": "anand10@lms.mn",
+      "password": "123456",
+      "role": "STUDENT",
+      "status": "active",
+      "bio": "10B"
+    },
+    {
+      "id": "s13",
+      "name": "Suvd",
+      "email": "suvd10@lms.mn",
+      "password": "123456",
+      "role": "STUDENT",
+      "status": "active",
+      "bio": "10B"
+    },
+    {
+      "id": "s14",
+      "name": "Bilegt",
+      "email": "bilegt10@lms.mn",
+      "password": "123456",
+      "role": "STUDENT",
+      "status": "active",
+      "bio": "10B"
+    },
+    {
+      "id": "s15",
+      "name": "Enkhjin",
+      "email": "enkhjin10@lms.mn",
+      "password": "123456",
+      "role": "STUDENT",
+      "status": "active",
+      "bio": "10B"
+    },
+    {
+      "id": "s16",
+      "name": "Dulguun",
+      "email": "dulguun10@lms.mn",
+      "password": "123456",
+      "role": "STUDENT",
+      "status": "active",
+      "bio": "10B"
+    },
+    {
+      "id": "s17",
+      "name": "Misheel",
+      "email": "misheel10@lms.mn",
+      "password": "123456",
+      "role": "STUDENT",
+      "status": "active",
+      "bio": "10B"
+    },
+    {
+      "id": "s18",
+      "name": "Ider",
+      "email": "ider10@lms.mn",
+      "password": "123456",
+      "role": "STUDENT",
+      "status": "active",
+      "bio": "10B"
+    },
+    {
+      "id": "s19",
+      "name": "Ariun",
+      "email": "ariun10@lms.mn",
+      "password": "123456",
+      "role": "STUDENT",
+      "status": "active",
+      "bio": "10B"
+    },
+    {
+      "id": "s20",
+      "name": "Tselmeg",
+      "email": "tselmeg10@lms.mn",
+      "password": "123456",
+      "role": "STUDENT",
+      "status": "active",
+      "bio": "10B"
+    },
+    {
+      "id": "f957ce82-21dd-4377-9b39-a7fad2cf0565",
+      "status": "active",
+      "role": "STUDENT",
+      "name": "bambar",
+      "email": "bambar10@gmail.com",
+      "password": "11223344",
+      "bio": "student"
+    }
+  ],
+  "courses": [
+    {
+      "id": "c1",
+      "title": "Математик",
+      "description": "Алгебр, геометр, бодлого бодох аргачлал болон шалгалтын бэлтгэл.",
+      "category": "Математик",
+      "teacherId": "u2",
+      "status": "active",
+      "studentIds": [
+        "u3",
+        "63b185be-88d3-406d-b1af-0262a4d1bd92",
+        "6d9d52a7-e515-467e-8191-6c0cce0934ef",
+        "s04",
+        "s05",
+        "s06",
+        "s07",
+        "s08",
+        "s09",
+        "s10",
+        "f957ce82-21dd-4377-9b39-a7fad2cf0565"
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "Биеийн тамир",
+      "description": "Ерөнхий хөгжлийн дасгал, багийн спорт, эрүүл мэндийн дадал.",
+      "category": "Биеийн тамир",
+      "teacherId": "t4",
+      "status": "active",
+      "studentIds": [
+        "u3",
+        "s04",
+        "s06",
+        "s08",
+        "s10",
+        "s12",
+        "s14",
+        "s16",
+        "s18",
+        "s20",
+        "f957ce82-21dd-4377-9b39-a7fad2cf0565"
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "Монгол хэл",
+      "description": "Зөв бичих дүрэм, найруулга, эх зохион бичих чадвар.",
+      "category": "ЕБС - Хэл",
+      "teacherId": "3bf6525b-df10-4c6e-8eca-8d0bebce0ddd",
+      "status": "active",
+      "studentIds": [
+        "u3",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s16",
+        "s17",
+        "s18",
+        "s19",
+        "s20",
+        "f957ce82-21dd-4377-9b39-a7fad2cf0565"
+      ]
+    },
+    {
+      "id": "c4",
+      "title": "Англи хэл",
+      "description": "Үгийн сан, дүрэм, унших болон ярих дадлага.",
+      "category": "ЕБС - Хэл",
+      "teacherId": "3bf6525b-df10-4c6e-8eca-8d0bebce0ddd",
+      "status": "active",
+      "studentIds": [
+        "63b185be-88d3-406d-b1af-0262a4d1bd92",
+        "6d9d52a7-e515-467e-8191-6c0cce0934ef",
+        "s05",
+        "s07",
+        "s09",
+        "s11",
+        "s13",
+        "s15",
+        "s17",
+        "s19",
+        "f957ce82-21dd-4377-9b39-a7fad2cf0565"
+      ]
+    },
+    {
+      "id": "c5",
+      "title": "Физик",
+      "description": "Хөдөлгөөн, хүч, энерги болон туршилтын суурь ойлголт.",
+      "category": "ЕБС - Байгалийн ухаан",
+      "teacherId": "t3",
+      "status": "active",
+      "studentIds": [
+        "s04",
+        "s05",
+        "s06",
+        "s07",
+        "s08",
+        "s09",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "f957ce82-21dd-4377-9b39-a7fad2cf0565"
+      ]
+    }
+  ],
+  "assignments": [
+    {
+      "id": "a1",
+      "courseId": "c1",
+      "title": "Алгебрийн бодлого",
+      "description": "Квадрат тэгшитгэл болон систем тэгшитгэлийн дасгал бод.",
+      "dueDate": "2026-05-15",
+      "submissions": [
+        {
+          "studentId": "u3",
+          "content": "Бодлогын хариуг дэвтэр дээр бичиж оруулсан.",
+          "submittedAt": "2026-05-01"
+        },
+        {
+          "studentId": "6d9d52a7-e515-467e-8191-6c0cce0934ef",
+          "content": "1.x=10 y+5=x y=x-5 y=5 2.x=3 x*3=9",
+          "submittedAt": "2026-05-01"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "courseId": "c2",
+      "title": "Гүйлтийн дасгал",
+      "description": "800 метрийн гүйлтийн хугацаагаа тэмдэглэж ир.",
+      "dueDate": "2026-05-18",
+      "submissions": [
+        {
+          "studentId": "f957ce82-21dd-4377-9b39-a7fad2cf0565",
+          "content": "guisen",
+          "submittedAt": "2026-05-01"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "courseId": "c3",
+      "title": "Эх зохион бичих",
+      "description": "Миний мөрөөдлийн мэргэжил сэдвээр 250 үгтэй эх бич.",
+      "dueDate": "2026-05-20",
+      "submissions": []
+    }
+  ],
+  "grades": [
+    {
+      "id": "g1",
+      "courseId": "c1",
+      "studentId": "u3",
+      "teacherId": "u2",
+      "score": 92,
+      "feedback": "Бодолтын алхам ойлгомжтой."
+    },
+    {
+      "id": "g2",
+      "courseId": "c3",
+      "studentId": "u3",
+      "teacherId": "3bf6525b-df10-4c6e-8eca-8d0bebce0ddd",
+      "score": 88,
+      "feedback": "Найруулга сайн, зөв бичих дүрмээ давтаарай."
+    },
+    {
+      "id": "g3",
+      "courseId": "c5",
+      "studentId": "s04",
+      "teacherId": "t3",
+      "score": 85,
+      "feedback": "Туршилтын тэмдэглэл сайн."
+    },
+    {
+      "id": "g4",
+      "courseId": "c2",
+      "studentId": "s08",
+      "teacherId": "t4",
+      "score": 95,
+      "feedback": "Идэвхтэй оролцсон."
+    }
+  ]
+}
